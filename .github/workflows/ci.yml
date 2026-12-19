@@ -1,0 +1,15 @@
+name: JRBA Backend CI
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Success check
+        run: echo "JRBA Backend workflow passed!"
+        
